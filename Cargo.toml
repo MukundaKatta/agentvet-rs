@@ -1,0 +1,20 @@
+[package]
+name = "agentvet"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["MukundaKatta"]
+description = "Validate LLM-generated tool args before execution. Throws a structured ToolArgError with LLM-friendly retry hints when the model hallucinates wrong types or missing fields."
+license = "MIT"
+repository = "https://github.com/MukundaKatta/agentvet-rs"
+homepage = "https://github.com/MukundaKatta/agentvet-rs"
+documentation = "https://docs.rs/agentvet"
+readme = "README.md"
+keywords = ["llm", "tool-use", "validation", "agent", "json-schema"]
+categories = ["api-bindings", "parser-implementations"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+jsonschema = { version = "0.30", default-features = false }
+thiserror = "2"
